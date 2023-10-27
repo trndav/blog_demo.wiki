@@ -1,0 +1,1 @@
+That is page without awesome footer?
